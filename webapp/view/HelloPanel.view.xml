@@ -1,0 +1,22 @@
+<mvc:View
+       controllerName="com.logaligroup.invoices.controller.HelloPanel"
+       xmlns="sap.m"
+       xmlns:mvc="sap.ui.core.mvc">
+
+           <Panel headerText="{i18n>helloPanel}">
+                <Button text="{i18n>helloDialog}"
+                        class="sapUiSmallMarginEnd"
+                        press="onOpenDialog"/>
+
+                <Button class="sapUiSmallMarginEnd"
+                        text="{i18n>showHelloButtonText}"
+                        press="onShowMessage"/>
+                        
+                <Input class="sapUiSmallMarginEnd"
+                       value="{modelo_view>/recipient/name}"
+                       width="60%" />
+                <Text text="Hello {modelo_view>/recipient/name}"
+                      class="boldElements"/>
+            </Panel>
+
+</mvc:View>

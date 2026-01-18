@@ -1,1 +1,6 @@
 /* Enter your custom styles here */
+/* Creamos una nueva clase */
+.boldElements{
+    margin-top: 5px;
+    font-weight: bold;
+}

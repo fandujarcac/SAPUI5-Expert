@@ -1,14 +1,17 @@
 <mvc:View controllerName="com.logaligroup.invoices.controller.Main"
     xmlns:mvc="sap.ui.core.mvc"
+    xmlns:core="sap.ui.core"
     xmlns="sap.m">
     <Page id="page" title="{i18n>title}">
         <content>
-            <Panel headerText="{i18n>helloPanel}">
-                <Button text="{i18n>showHelloButtonText}"
-                        press="onShowMessage"/>
-                <Input value="{modelo_view>/recipient/name}"
-                        width="60%" />
-            </Panel>
+    
+         <mvc:XMLView 
+                viewName="com.logaligroup.invoices.view.HelloPanel"/>
+        <core:Fragment 
+            id="form01"
+            fragmentName="com.logaligroup.invoices.fragment.Form01"
+            type="XML"
+            />
         </content>
     </Page>
 </mvc:View>
