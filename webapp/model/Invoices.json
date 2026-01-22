@@ -1,0 +1,412 @@
+{
+    "Invoices": [
+        {
+            "ProductName": "Laptop Pro 15",
+            "Quantity": 2,
+            "ExtendedPrice": 2400.00,
+            "ShipperName": "DHL Express",
+            "ShippedDate": "2025-10-04T00:00:00",
+            "Status": "A"
+        },
+        {
+            "ProductName": "Monitor 4K",
+            "Quantity": 5,
+            "ExtendedPrice": 1750.00,
+            "ShipperName": "FedEx",
+            "ShippedDate": "2025-10-05T00:00:00",
+            "Status": "B"
+        },
+        {
+            "ProductName": "Teclado Mecánico",
+            "Quantity": 10,
+            "ExtendedPrice": 850.00,
+            "ShipperName": "UPS",
+            "ShippedDate": "2025-10-06T00:00:00",
+            "Status": "C"
+        },
+        {
+            "ProductName": "Ratón Inalámbrico",
+            "Quantity": 15,
+            "ExtendedPrice": 450.00,
+            "ShipperName": "DHL Express",
+            "ShippedDate": "2025-10-07T00:00:00",
+            "Status": "A"
+        },
+        {
+            "ProductName": "Escritorio Elevable",
+            "Quantity": 1,
+            "ExtendedPrice": 500.00,
+            "ShipperName": "Logística Global",
+            "ShippedDate": "2025-10-08T00:00:00",
+            "Status": "B"
+        },
+        {
+            "ProductName": "Silla Ergonómica",
+            "Quantity": 3,
+            "ExtendedPrice": 900.00,
+            "ShipperName": "FedEx",
+            "ShippedDate": "2025-10-09T00:00:00",
+            "Status": "A"
+        },
+        {
+            "ProductName": "Auriculares Noise Cancelling",
+            "Quantity": 8,
+            "ExtendedPrice": 1600.00,
+            "ShipperName": "UPS",
+            "ShippedDate": "2025-10-10T00:00:00",
+            "Status": "C"
+        },
+        {
+            "ProductName": "Webcam HD",
+            "Quantity": 12,
+            "ExtendedPrice": 720.00,
+            "ShipperName": "DHL Express",
+            "ShippedDate": "2025-10-11T00:00:00",
+            "Status": "B"
+        },
+        {
+            "ProductName": "Micrófono USB",
+            "Quantity": 4,
+            "ExtendedPrice": 480.00,
+            "ShipperName": "FedEx",
+            "ShippedDate": "2025-10-12T00:00:00",
+            "Status": "A"
+        },
+        {
+            "ProductName": "Disco Duro Externo 2TB",
+            "Quantity": 20,
+            "ExtendedPrice": 1400.00,
+            "ShipperName": "UPS",
+            "ShippedDate": "2025-10-13T00:00:00",
+            "Status": "C"
+        },
+        {
+            "ProductName": "Memoria RAM 16GB",
+            "Quantity": 10,
+            "ExtendedPrice": 950.00,
+            "ShipperName": "DHL Express",
+            "ShippedDate": "2025-10-14T00:00:00",
+            "Status": "A"
+        },
+        {
+            "ProductName": "Tarjeta Gráfica RTX",
+            "Quantity": 1,
+            "ExtendedPrice": 850.00,
+            "ShipperName": "FedEx",
+            "ShippedDate": "2025-10-15T00:00:00",
+            "Status": "B"
+        },
+        {
+            "ProductName": "Procesador i7",
+            "Quantity": 5,
+            "ExtendedPrice": 1850.00,
+            "ShipperName": "UPS",
+            "ShippedDate": "2025-10-16T00:00:00",
+            "Status": "C"
+        },
+        {
+            "ProductName": "Placa Base Z690",
+            "Quantity": 3,
+            "ExtendedPrice": 750.00,
+            "ShipperName": "DHL Express",
+            "ShippedDate": "2025-10-17T00:00:00",
+            "Status": "A"
+        },
+        {
+            "ProductName": "Fuente de Alimentación 750W",
+            "Quantity": 6,
+            "ExtendedPrice": 600.00,
+            "ShipperName": "FedEx",
+            "ShippedDate": "2025-10-18T00:00:00",
+            "Status": "B"
+        },
+        {
+            "ProductName": "Carcasa PC RGB",
+            "Quantity": 4,
+            "ExtendedPrice": 440.00,
+            "ShipperName": "UPS",
+            "ShippedDate": "2025-10-19T00:00:00",
+            "Status": "C"
+        },
+        {
+            "ProductName": "Ventilador CPU Noctua",
+            "Quantity": 9,
+            "ExtendedPrice": 630.00,
+            "ShipperName": "DHL Express",
+            "ShippedDate": "2025-10-20T00:00:00",
+            "Status": "A"
+        },
+        {
+            "ProductName": "Cable HDMI 2.1",
+            "Quantity": 50,
+            "ExtendedPrice": 500.00,
+            "ShipperName": "FedEx",
+            "ShippedDate": "2025-10-21T00:00:00",
+            "Status": "B"
+        },
+        {
+            "ProductName": "Impresora Láser",
+            "Quantity": 2,
+            "ExtendedPrice": 400.00,
+            "ShipperName": "UPS",
+            "ShippedDate": "2025-10-22T00:00:00",
+            "Status": "C"
+        },
+        {
+            "ProductName": "Tóner Negro",
+            "Quantity": 10,
+            "ExtendedPrice": 550.00,
+            "ShipperName": "DHL Express",
+            "ShippedDate": "2025-10-23T00:00:00",
+            "Status": "A"
+        },
+        {
+            "ProductName": "Smartwatch V3",
+            "Quantity": 7,
+            "ExtendedPrice": 1400.00,
+            "ShipperName": "FedEx",
+            "ShippedDate": "2025-10-24T00:00:00",
+            "Status": "B"
+        },
+        {
+            "ProductName": "Tablet 10 pulgadas",
+            "Quantity": 4,
+            "ExtendedPrice": 1200.00,
+            "ShipperName": "UPS",
+            "ShippedDate": "2025-10-25T00:00:00",
+            "Status": "C"
+        },
+        {
+            "ProductName": "Funda para Laptop",
+            "Quantity": 15,
+            "ExtendedPrice": 300.00,
+            "ShipperName": "DHL Express",
+            "ShippedDate": "2025-10-26T00:00:00",
+            "Status": "A"
+        },
+        {
+            "ProductName": "Luz LED de Escritorio",
+            "Quantity": 11,
+            "ExtendedPrice": 385.00,
+            "ShipperName": "FedEx",
+            "ShippedDate": "2025-10-27T00:00:00",
+            "Status": "B"
+        },
+        {
+            "ProductName": "Adaptador USB-C Hub",
+            "Quantity": 25,
+            "ExtendedPrice": 1250.00,
+            "ShipperName": "UPS",
+            "ShippedDate": "2025-10-28T00:00:00",
+            "Status": "C"
+        },
+        {
+            "ProductName": "Cámara de Seguridad",
+            "Quantity": 6,
+            "ExtendedPrice": 660.00,
+            "ShipperName": "DHL Express",
+            "ShippedDate": "2025-10-29T00:00:00",
+            "Status": "A"
+        },
+        {
+            "ProductName": "Altavoz Inteligente",
+            "Quantity": 8,
+            "ExtendedPrice": 400.00,
+            "ShipperName": "FedEx",
+            "ShippedDate": "2025-10-30T00:00:00",
+            "Status": "B"
+        },
+        {
+            "ProductName": "Router WiFi 6",
+            "Quantity": 5,
+            "ExtendedPrice": 750.00,
+            "ShipperName": "UPS",
+            "ShippedDate": "2025-10-31T00:00:00",
+            "Status": "C"
+        },
+        {
+            "ProductName": "Repetidor de Señal",
+            "Quantity": 10,
+            "ExtendedPrice": 300.00,
+            "ShipperName": "DHL Express",
+            "ShippedDate": "2025-11-01T00:00:00",
+            "Status": "A"
+        },
+        {
+            "ProductName": "SSD NVMe 1TB",
+            "Quantity": 12,
+            "ExtendedPrice": 1320.00,
+            "ShipperName": "FedEx",
+            "ShippedDate": "2025-11-02T00:00:00",
+            "Status": "B"
+        },
+        {
+            "ProductName": "Pasta Térmica",
+            "Quantity": 30,
+            "ExtendedPrice": 240.00,
+            "ShipperName": "UPS",
+            "ShippedDate": "2025-11-03T00:00:00",
+            "Status": "C"
+        },
+        {
+            "ProductName": "Soporte para Monitor",
+            "Quantity": 4,
+            "ExtendedPrice": 200.00,
+            "ShipperName": "DHL Express",
+            "ShippedDate": "2025-11-04T00:00:00",
+            "Status": "A"
+        },
+        {
+            "ProductName": "Batería Externa 20Ah",
+            "Quantity": 14,
+            "ExtendedPrice": 700.00,
+            "ShipperName": "FedEx",
+            "ShippedDate": "2025-11-05T00:00:00",
+            "Status": "B"
+        },
+        {
+            "ProductName": "Cargador Rápido GaN",
+            "Quantity": 20,
+            "ExtendedPrice": 800.00,
+            "ShipperName": "UPS",
+            "ShippedDate": "2025-11-06T00:00:00",
+            "Status": "C"
+        },
+        {
+            "ProductName": "Lápiz Óptico",
+            "Quantity": 7,
+            "ExtendedPrice": 490.00,
+            "ShipperName": "DHL Express",
+            "ShippedDate": "2025-11-07T00:00:00",
+            "Status": "A"
+        },
+        {
+            "ProductName": "Protector de Pantalla",
+            "Quantity": 40,
+            "ExtendedPrice": 400.00,
+            "ShipperName": "FedEx",
+            "ShippedDate": "2025-11-08T00:00:00",
+            "Status": "B"
+        },
+        {
+            "ProductName": "Mochila Técnica",
+            "Quantity": 5,
+            "ExtendedPrice": 425.00,
+            "ShipperName": "UPS",
+            "ShippedDate": "2025-11-09T00:00:00",
+            "Status": "C"
+        },
+        {
+            "ProductName": "Alfombrilla XXL",
+            "Quantity": 18,
+            "ExtendedPrice": 540.00,
+            "ShipperName": "DHL Express",
+            "ShippedDate": "2025-11-10T00:00:00",
+            "Status": "A"
+        },
+        {
+            "ProductName": "Switch Gigabit 8 puertos",
+            "Quantity": 6,
+            "ExtendedPrice": 180.00,
+            "ShipperName": "FedEx",
+            "ShippedDate": "2025-11-11T00:00:00",
+            "Status": "B"
+        },
+        {
+            "ProductName": "Cable Ethernet Cat7",
+            "Quantity": 35,
+            "ExtendedPrice": 350.00,
+            "ShipperName": "UPS",
+            "ShippedDate": "2025-11-12T00:00:00",
+            "Status": "C"
+        },
+        {
+            "ProductName": "Estación de Acoplamiento",
+            "Quantity": 3,
+            "ExtendedPrice": 450.00,
+            "ShipperName": "DHL Express",
+            "ShippedDate": "2025-11-13T00:00:00",
+            "Status": "A"
+        },
+        {
+            "ProductName": "Gafas de Luz Azul",
+            "Quantity": 22,
+            "ExtendedPrice": 550.00,
+            "ShipperName": "FedEx",
+            "ShippedDate": "2025-11-14T00:00:00",
+            "Status": "B"
+        },
+        {
+            "ProductName": "Organizador de Cables",
+            "Quantity": 50,
+            "ExtendedPrice": 250.00,
+            "ShipperName": "UPS",
+            "ShippedDate": "2025-11-15T00:00:00",
+            "Status": "C"
+        },
+        {
+            "ProductName": "Aire Comprimido Pack",
+            "Quantity": 12,
+            "ExtendedPrice": 144.00,
+            "ShipperName": "DHL Express",
+            "ShippedDate": "2025-11-16T00:00:00",
+            "Status": "A"
+        },
+        {
+            "ProductName": "Kit de Herramientas PC",
+            "Quantity": 5,
+            "ExtendedPrice": 250.00,
+            "ShipperName": "FedEx",
+            "ShippedDate": "2025-11-17T00:00:00",
+            "Status": "B"
+        },
+        {
+            "ProductName": "Lector de Tarjetas SD",
+            "Quantity": 16,
+            "ExtendedPrice": 320.00,
+            "ShipperName": "UPS",
+            "ShippedDate": "2025-11-18T00:00:00",
+            "Status": "C"
+        },
+        {
+            "ProductName": "Soporte Vertical Laptop",
+            "Quantity": 7,
+            "ExtendedPrice": 210.00,
+            "ShipperName": "DHL Express",
+            "ShippedDate": "2025-11-19T00:00:00",
+            "Status": "A"
+        },
+        {
+            "ProductName": "Anillo de Luz LED",
+            "Quantity": 9,
+            "ExtendedPrice": 270.00,
+            "ShipperName": "FedEx",
+            "ShippedDate": "2025-11-20T00:00:00",
+            "Status": "B"
+        },
+        {
+            "ProductName": "Brazo Hidráulico Monitor",
+            "Quantity": 2,
+            "ExtendedPrice": 160.00,
+            "ShipperName": "UPS",
+            "ShippedDate": "2025-11-21T00:00:00",
+            "Status": "C"
+        },
+        {
+            "ProductName": "Puntero Láser Presentaciones",
+            "Quantity": 13,
+            "ExtendedPrice": 260.00,
+            "ShipperName": "DHL Express",
+            "ShippedDate": "2025-11-22T00:00:00",
+            "Status": "A"
+        },
+        {
+            "ProductName": "Reposapiés Ergonómico",
+            "Quantity": 4,
+            "ExtendedPrice": 180.00,
+            "ShipperName": "FedEx",
+            "ShippedDate": "2025-11-23T00:00:00",
+            "Status": "B"
+        }
+    ]
+}

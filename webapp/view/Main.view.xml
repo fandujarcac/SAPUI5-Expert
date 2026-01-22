@@ -5,13 +5,16 @@
     <Page id="page" title="{i18n>title}">
         <content>
     
-         <mvc:XMLView 
+        <mvc:XMLView 
                 viewName="com.logaligroup.invoices.view.HelloPanel"/>
         <core:Fragment 
             id="form01"
             fragmentName="com.logaligroup.invoices.fragment.Form01"
-            type="XML"
-            />
+            type="XML" />
+
+        <mvc:XMLView 
+             viewName="com.logaligroup.invoices.view.InvoicesList"
+             type="XML"/>
         </content>
     </Page>
 </mvc:View>

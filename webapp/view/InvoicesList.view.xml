@@ -1,0 +1,21 @@
+<mvc:View
+        xmlns="sap.m"
+        xmlns:mvc="sap.ui.core.mvc">
+        <!-- En la propiedad items de List se le indica el nombre del modelo (invoices-json)
+             y el nombre del array que es Invoices (con la /), tal como se puede ver en el invoices.json
+             Ese items actua por debajo como un FOR que recorre todos los campos -->
+        <List
+                id="List"
+                headerText="{i18n>invoices}"
+                class="sapUiResponsiveMargin"
+                items="{invoices>/Invoices}"
+                width="auto">
+            <items>
+                <ObjectListItem 
+                    title="{invoices>ProductName} x {invoices>Quantity}"
+                    />
+            </items>
+
+        </List>
+
+</mvc:View>
