@@ -14,6 +14,15 @@
       "id": "@sap/generator-fiori:basic",
       "version": "1.20.0",
       "toolsId": "07fe29ff-e268-4453-bb79-f261a89dea22"
+    },
+    "dataSources": {
+      "northwind_srv": {
+        "type": "OData",
+        "uri": "/v2/northwind/northwind.svc",
+        "settings": {
+          "odataVersion": "2.0"
+        }
+      }
     }
   },
   "sap.ui": {
@@ -52,11 +61,14 @@
           "bundleName": "com.logaligroup.invoices.i18n.i18n"
         }
       },
-        "invoices": {
-          "type": "sap.ui.model.json.JSONModel",
-          "uri": "model/Invoices.json"
-        }
-      
+      "invoices": {
+        "type": "sap.ui.model.json.JSONModel",
+        "uri": "model/Invoices.json"
+      },
+      "northwind":{
+        "dataSource": "northwind_srv",
+        "preload": true
+      }
     },
     "resources": {
       "css": [
@@ -84,13 +96,24 @@
           "target": [
             "TargetMain"
           ]
+        },
+        {
+          "name": "RouteDetails",
+          "pattern": "detail/{path}:?query:",
+          "target": "TargetDetail"
         }
       ],
       "targets": {
+
         "TargetMain": {
           "id": "Main",
           "name": "Main"
+        },
+        
+        "TargetDetail": {
+          "name": "Detail"
         }
+        
       }
     },
     "rootView": {

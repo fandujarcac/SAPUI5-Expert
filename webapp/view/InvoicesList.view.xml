@@ -1,5 +1,7 @@
 <mvc:View
+        controllerName="com.logaligroup.invoices.controller.InvoicesList"
         xmlns="sap.m"
+        xmlns:core="sap.ui.core"
         xmlns:mvc="sap.ui.core.mvc">
         <!-- En la propiedad items de List se le indica el nombre del modelo (invoices-json)
              y el nombre del array que es Invoices (con la /), tal como se puede ver en el invoices.json
@@ -8,12 +10,71 @@
                 id="List"
                 headerText="{i18n>invoices}"
                 class="sapUiResponsiveMargin"
-                items="{invoices>/Invoices}"
+                items="{
+                    path: 'northwind>/Invoices',
+                    
+                    filters:{
+                        path: 'ExtendedPrice',
+                        operator: 'BT',
+                        value1: '0.00',
+                        value2: '500.00' 
+                    },
+                    sorter: {
+                        path: 'ShipperName',
+                        group: true
+                    }    
+                }"          
+                
                 width="auto">
+            <!-- hemos cambiado el items items="{northwind>/Invoices}" que recupera los items, por otro con agrupación-->
+            <headerToolbar>
+                <Toolbar >
+                <!-- Si añadimos una nueva cabecera, tenemos que volver a poner el título porque el
+                     anterior se borra. El de la lista-->
+                    <Title text="{i18n>invoices}"/>
+                    <!-- Se añade una búsqueda, el <ToolbarSpace> lo que hace es poner todo a la derecha -->
+                    <ToolbarSpacer />
+                    <SearchField    search="onSearchPress"
+                                    width="50%"/>
+                </Toolbar>
+            </headerToolbar>
             <items>
                 <ObjectListItem 
-                    title="{invoices>ProductName} x {invoices>Quantity}"
-                    />
+                    title="{northwind>ProductName} x {northwind>Quantity}"
+                    type="Navigation"
+                    press="onNavToDetail"
+                    number="{
+                            parts: [ 
+                                'northwind>ExtendedPrice',
+                                'currency>/usd'
+                            ],
+                            type: 'sap.ui.model.type.Currency',
+                            formatOptions: {
+                                showMeasure: false    
+                            } 
+                    }"
+                    numberUnit="{currency>/usd}" 
+                    
+                    numberState="{=
+                        ( ${northwind>ExtendedPrice} &gt;= 0.00 &amp;&amp; ${northwind>ExtendedPrice} &lt;= 500.00)? 'Error' : 
+                        ( ${northwind>ExtendedPrice} &gt;= 500.00 &amp;&amp; ${northwind>ExtendedPrice} &lt;= 1000.00)? 'Warning' : 
+                        ( ${northwind>ExtendedPrice} &gt;= 1000.00 &amp;&amp; ${northwind>ExtendedPrice} &lt;= 1500.00)? 'Success' : 'Information'
+                        }">
+
+                    <!-- <firstStatus>
+                        <ObjectStatus
+                        core:require="{
+                            MyFormmatter: 'com/logaligroup/invoices/model/formmatters'
+                        }"
+                        text="{
+                            path: 'northwind>Status',
+                            formatter: 'MyFormmatter.statusText.bind($controller)'
+                        }"/>
+                        
+                    </firstStatus> -->
+                    
+                 </ObjectListItem>
+
             </items>
 
         </List>

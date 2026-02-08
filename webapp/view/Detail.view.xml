@@ -1,0 +1,30 @@
+<mvc:View
+    controllerName="com.logaligroup.invoices.controller.Detail"
+    xmlns="sap.m"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:rating="com.logaligroup.invoices.control">
+
+    <Page 
+        title="{i18n>detail}"
+        showNavButton="true"
+        navButtonPress="onNavToBack">
+
+        <ObjectHeader title = "{northwind>Quantity} x {northwind>ProductName}">
+            <attributes>
+                <ObjectAttribute text="ShipName:    {northwind>ShipName}"/>
+                <ObjectAttribute text="ShipAddress: {northwind>ShipAddress}"/>
+                <ObjectAttribute text="ShipCity:    {northwind>ShipCity}"/>
+                <ObjectAttribute text="ShipRegion:  {northwind>ShipRegion}"/>
+                <ObjectAttribute text="ShipPostalC: {northwind>ShipPostalCode}"/>
+                <ObjectAttribute text="ShipCountry: {northwind>ShipCountry}"/>
+                <ObjectAttribute text="CustomerID:  {northwind>CustomerID}"/>
+                <ObjectAttribute text="CustomerName:{northwind>CustomerName}"/>
+            </attributes>
+        </ObjectHeader>
+        
+        <rating:ProductRating id="rating"
+                              class="sapUiSamllMarginBeginEnd"/>
+    
+    </Page>
+
+</mvc:View>
