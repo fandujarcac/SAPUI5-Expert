@@ -22,8 +22,9 @@
             </attributes>
         </ObjectHeader>
         
-        <rating:ProductRating id="rating"
-                              class="sapUiSamllMarginBeginEnd"/>
+        <rating:ProductRating id="ProductRating"
+                              class="sapUiSamllMarginBeginEnd"
+                              change="onRatingChange"/>
     
     </Page>
 
