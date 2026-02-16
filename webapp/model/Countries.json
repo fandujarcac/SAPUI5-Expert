@@ -1,0 +1,379 @@
+{
+  "Countries": [
+    {
+      "code": "AF",
+      "country": "Afganistán",
+      "flag": "https://flagcdn.com/w320/af.png"
+    },
+    {
+      "code": "AL",
+      "country": "Albania",
+      "flag": "https://flagcdn.com/w320/al.png"
+    },
+    {
+      "code": "DE",
+      "country": "Alemania",
+      "flag": "https://flagcdn.com/w320/de.png"
+    },
+    {
+      "code": "AD",
+      "country": "Andorra",
+      "flag": "https://flagcdn.com/w320/ad.png"
+    },
+    {
+      "code": "AO",
+      "country": "Angola",
+      "flag": "https://flagcdn.com/w320/ao.png"
+    },
+    {
+      "code": "SA",
+      "country": "Arabia Saudita",
+      "flag": "https://flagcdn.com/w320/sa.png"
+    },
+    {
+      "code": "AR",
+      "country": "Argentina",
+      "flag": "https://flagcdn.com/w320/ar.png"
+    },
+    {
+      "code": "AM",
+      "country": "Armenia",
+      "flag": "https://flagcdn.com/w320/am.png"
+    },
+    {
+      "code": "AU",
+      "country": "Australia",
+      "flag": "https://flagcdn.com/w320/au.png"
+    },
+    {
+      "code": "AT",
+      "country": "Austria",
+      "flag": "https://flagcdn.com/w320/at.png"
+    },
+    {
+      "code": "BE",
+      "country": "Bélgica",
+      "flag": "https://flagcdn.com/w320/be.png"
+    },
+    {
+      "code": "BO",
+      "country": "Bolivia",
+      "flag": "https://flagcdn.com/w320/bo.png"
+    },
+    {
+      "code": "BR",
+      "country": "Brasil",
+      "flag": "https://flagcdn.com/w320/br.png"
+    },
+    {
+      "code": "BG",
+      "country": "Bulgaria",
+      "flag": "https://flagcdn.com/w320/bg.png"
+    },
+    {
+      "code": "CA",
+      "country": "Canadá",
+      "flag": "https://flagcdn.com/w320/ca.png"
+    },
+    {
+      "code": "CL",
+      "country": "Chile",
+      "flag": "https://flagcdn.com/w320/cl.png"
+    },
+    {
+      "code": "CN",
+      "country": "China",
+      "flag": "https://flagcdn.com/w320/cn.png"
+    },
+    {
+      "code": "CO",
+      "country": "Colombia",
+      "flag": "https://flagcdn.com/w320/co.png"
+    },
+    {
+      "code": "KR",
+      "country": "Corea del Sur",
+      "flag": "https://flagcdn.com/w320/kr.png"
+    },
+    {
+      "code": "CR",
+      "country": "Costa Rica",
+      "flag": "https://flagcdn.com/w320/cr.png"
+    },
+    {
+      "code": "HR",
+      "country": "Croacia",
+      "flag": "https://flagcdn.com/w320/hr.png"
+    },
+    {
+      "code": "CU",
+      "country": "Cuba",
+      "flag": "https://flagcdn.com/w320/cu.png"
+    },
+    {
+      "code": "DK",
+      "country": "Dinamarca",
+      "flag": "https://flagcdn.com/w320/dk.png"
+    },
+    {
+      "code": "EC",
+      "country": "Ecuador",
+      "flag": "https://flagcdn.com/w320/ec.png"
+    },
+    {
+      "code": "EG",
+      "country": "Egipto",
+      "flag": "https://flagcdn.com/w320/eg.png"
+    },
+    {
+      "code": "SV",
+      "country": "El Salvador",
+      "flag": "https://flagcdn.com/w320/sv.png"
+    },
+    {
+      "code": "AE",
+      "country": "Emiratos Árabes Unidos",
+      "flag": "https://flagcdn.com/w320/ae.png"
+    },
+    {
+      "code": "ES",
+      "country": "España",
+      "flag": "https://flagcdn.com/w320/es.png"
+    },
+    {
+      "code": "US",
+      "country": "Estados Unidos",
+      "flag": "https://flagcdn.com/w320/us.png"
+    },
+    {
+      "code": "EE",
+      "country": "Estonia",
+      "flag": "https://flagcdn.com/w320/ee.png"
+    },
+    {
+      "code": "FI",
+      "country": "Finlandia",
+      "flag": "https://flagcdn.com/w320/fi.png"
+    },
+    {
+      "code": "FR",
+      "country": "Francia",
+      "flag": "https://flagcdn.com/w320/fr.png"
+    },
+    {
+      "code": "GR",
+      "country": "Grecia",
+      "flag": "https://flagcdn.com/w320/gr.png"
+    },
+    {
+      "code": "GT",
+      "country": "Guatemala",
+      "flag": "https://flagcdn.com/w320/gt.png"
+    },
+    {
+      "code": "HN",
+      "country": "Honduras",
+      "flag": "https://flagcdn.com/w320/hn.png"
+    },
+    {
+      "code": "HU",
+      "country": "Hungría",
+      "flag": "https://flagcdn.com/w320/hu.png"
+    },
+    {
+      "code": "IN",
+      "country": "India",
+      "flag": "https://flagcdn.com/w320/in.png"
+    },
+    {
+      "code": "ID",
+      "country": "Indonesia",
+      "flag": "https://flagcdn.com/w320/id.png"
+    },
+    {
+      "code": "IE",
+      "country": "Irlanda",
+      "flag": "https://flagcdn.com/w320/ie.png"
+    },
+    {
+      "code": "IS",
+      "country": "Islandia",
+      "flag": "https://flagcdn.com/w320/is.png"
+    },
+    {
+      "code": "IL",
+      "country": "Israel",
+      "flag": "https://flagcdn.com/w320/il.png"
+    },
+    {
+      "code": "IT",
+      "country": "Italia",
+      "flag": "https://flagcdn.com/w320/it.png"
+    },
+    {
+      "code": "JP",
+      "country": "Japón",
+      "flag": "https://flagcdn.com/w320/jp.png"
+    },
+    {
+      "code": "KZ",
+      "country": "Kazajistán",
+      "flag": "https://flagcdn.com/w320/kz.png"
+    },
+    {
+      "code": "LV",
+      "country": "Letonia",
+      "flag": "https://flagcdn.com/w320/lv.png"
+    },
+    {
+      "code": "LT",
+      "country": "Lituania",
+      "flag": "https://flagcdn.com/w320/lt.png"
+    },
+    {
+      "code": "LU",
+      "country": "Luxemburgo",
+      "flag": "https://flagcdn.com/w320/lu.png"
+    },
+    {
+      "code": "MY",
+      "country": "Malasia",
+      "flag": "https://flagcdn.com/w320/my.png"
+    },
+    {
+      "code": "MX",
+      "country": "México",
+      "flag": "https://flagcdn.com/w320/mx.png"
+    },
+    {
+      "code": "MA",
+      "country": "Marruecos",
+      "flag": "https://flagcdn.com/w320/ma.png"
+    },
+    {
+      "code": "NL",
+      "country": "Países Bajos",
+      "flag": "https://flagcdn.com/w320/nl.png"
+    },
+    {
+      "code": "NZ",
+      "country": "Nueva Zelanda",
+      "flag": "https://flagcdn.com/w320/nz.png"
+    },
+    {
+      "code": "NO",
+      "country": "Noruega",
+      "flag": "https://flagcdn.com/w320/no.png"
+    },
+    {
+      "code": "PA",
+      "country": "Panamá",
+      "flag": "https://flagcdn.com/w320/pa.png"
+    },
+    {
+      "code": "PY",
+      "country": "Paraguay",
+      "flag": "https://flagcdn.com/w320/py.png"
+    },
+    {
+      "code": "PE",
+      "country": "Perú",
+      "flag": "https://flagcdn.com/w320/pe.png"
+    },
+    {
+      "code": "PL",
+      "country": "Polonia",
+      "flag": "https://flagcdn.com/w320/pl.png"
+    },
+    {
+      "code": "PT",
+      "country": "Portugal",
+      "flag": "https://flagcdn.com/w320/pt.png"
+    },
+    {
+      "code": "GB",
+      "country": "Reino Unido",
+      "flag": "https://flagcdn.com/w320/gb.png"
+    },
+    {
+      "code": "CZ",
+      "country": "República Checa",
+      "flag": "https://flagcdn.com/w320/cz.png"
+    },
+    {
+      "code": "RO",
+      "country": "Rumanía",
+      "flag": "https://flagcdn.com/w320/ro.png"
+    },
+    {
+      "code": "RU",
+      "country": "Rusia",
+      "flag": "https://flagcdn.com/w320/ru.png"
+    },
+    {
+      "code": "RS",
+      "country": "Serbia",
+      "flag": "https://flagcdn.com/w320/rs.png"
+    },
+    {
+      "code": "SG",
+      "country": "Singapur",
+      "flag": "https://flagcdn.com/w320/sg.png"
+    },
+    {
+      "code": "SK",
+      "country": "Eslovaquia",
+      "flag": "https://flagcdn.com/w320/sk.png"
+    },
+    {
+      "code": "SI",
+      "country": "Eslovenia",
+      "flag": "https://flagcdn.com/w320/si.png"
+    },
+    {
+      "code": "ZA",
+      "country": "Sudáfrica",
+      "flag": "https://flagcdn.com/w320/za.png"
+    },
+    {
+      "code": "SE",
+      "country": "Suecia",
+      "flag": "https://flagcdn.com/w320/se.png"
+    },
+    {
+      "code": "CH",
+      "country": "Suiza",
+      "flag": "https://flagcdn.com/w320/ch.png"
+    },
+    {
+      "code": "TH",
+      "country": "Tailandia",
+      "flag": "https://flagcdn.com/w320/th.png"
+    },
+    {
+      "code": "TR",
+      "country": "Turquía",
+      "flag": "https://flagcdn.com/w320/tr.png"
+    },
+    {
+      "code": "UA",
+      "country": "Ucrania",
+      "flag": "https://flagcdn.com/w320/ua.png"
+    },
+    {
+      "code": "UY",
+      "country": "Uruguay",
+      "flag": "https://flagcdn.com/w320/uy.png"
+    },
+    {
+      "code": "VE",
+      "country": "Venezuela",
+      "flag": "https://flagcdn.com/w320/ve.png"
+    },
+    {
+      "code": "VN",
+      "country": "Vietnam",
+      "flag": "https://flagcdn.com/w320/vn.png"
+    }
+  ]
+}

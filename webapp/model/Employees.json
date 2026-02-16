@@ -1,0 +1,39 @@
+{
+  "Employees": [
+    {
+      "EmployeeID": "1",
+      "LastName": "García Lopez",
+      "FirstName": "María",
+      "Country": "ES",
+      "City": "Madrid",
+      "PostalCode": "28021",
+      "Orders": [
+        {
+          "OrderID": "208",
+          "Freight": "65",
+          "ShipAddress": "Calle Alcala"
+        },
+        {
+          "OrderID": "2096",
+          "Freight": "21",
+          "ShipAddress": "Calle Mayor"
+        }
+      ]
+    },
+    {
+      "EmployeeID": "2",
+      "LastName": "Fernandez Díaz",
+      "FirstName": "Pedro",
+      "Country": "ES",
+      "City": "Granada",
+      "PostalCode": "18001",
+      "Orders": [
+        {
+          "OrderID": "300",
+          "Freight": "50",
+          "ShipAddress": "Calle Recogidas"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+<mvc:View 
+    controllerName="com.logaligroup.employees.controller.App"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Shell id="Shell">
+        <App id="app">
+        </App>
+    </Shell>
+
+</mvc:View>
